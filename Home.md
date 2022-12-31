@@ -17,3 +17,6 @@ Welcome to the nonebot-plugin-gachalogs wiki!
 
 
 ![成就示意图](https://user-images.githubusercontent.com/22407052/210079232-795616d8-d85b-4940-9f84-bd12c9bdb3f7.PNG)
+
+
+![成就示意图](https://user-images.githubusercontent.com/22407052/210123003-541b2fb7-cd52-44e5-a0cd-23fc93fae7aa.png)
