@@ -20,3 +20,6 @@ Welcome to the nonebot-plugin-gachalogs wiki!
 
 
 ![成就示意图](https://user-images.githubusercontent.com/22407052/210123003-541b2fb7-cd52-44e5-a0cd-23fc93fae7aa.png)
+
+
+![成就示意图](https://user-images.githubusercontent.com/22407052/210336667-ecb56bcb-42dc-4235-ab17-1e30bea04362.PNG)
